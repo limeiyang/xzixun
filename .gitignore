@@ -38,3 +38,5 @@ coverage/
 
 # TypeScript cache
 *.tsbuildinfo
+
+backend/node_modules/.cache/
