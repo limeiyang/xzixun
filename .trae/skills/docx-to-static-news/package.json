@@ -1,0 +1,15 @@
+{
+  "name": "docx-to-static-news",
+  "version": "1.0.0",
+  "description": "Convert docx news to static HTML for X资讯网",
+  "main": "index.js",
+  "scripts": {
+    "publish": "node index.js"
+  },
+  "dependencies": {
+    "mammoth": "^1.6.0"
+  },
+  "keywords": ["docx", "static-site", "news"],
+  "author": "",
+  "license": "ISC"
+}
